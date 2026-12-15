@@ -1,11 +1,24 @@
-Hi 👋, I'm Aalya Saleh
+Hey World! I'm Aalya Saleh 👋
 
-🎓 BSc IT (Hons) Student
+BSc IT (Hons) Student | Aspiring Software Developer
 
-💻 Aspiring Software Developer
+Passionate about coding, problem-solving, and building projects from scratch. Currently exploring Full Stack Development and continuously improving my technical skills.
 
-🌱 Currently Learning Full Stack Development
+💻 Technical Skills
 
-🛠️ Skills: HTML, CSS, JavaScript
+- Web Technologies: HTML, CSS, JavaScript, Bootstrap
+- Tools: Git, GitHub, VS Code
 
-🚀 Learning, Building and Growing Every Day!
+🌱 Currently Learning
+
+- Frontend Development
+- Backend Development
+- Databases
+
+🚀 My Goal
+
+Building practical projects and growing as a Software Developer.
+
+🌐 Let's Connect!
+
+Feel free to explore my repositories and connect with me!
